@@ -1,5 +1,7 @@
 # Project Janus — Raw Research Archive
 
+https://drive.google.com/drive/folders/1cQGyx5kAxiA5VDH4BDj0ZOkpisch2_KB?usp=sharing
+
 This repository is a public archive of tensors, training scripts, and mechanistic interpretability artifacts generated during the development of a nano-scale transformer (~40M parameters) trained mostly on a poorly cleaned Wikitext-103 dataset.
 
 It is not a framework, a tutorial, or a reusable toolkit. The training scripts are highly customized for a specific research objective — enforcing orthogonality using a homeostatic P controller.
